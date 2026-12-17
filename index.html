@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arpit Srivastav · Technical writer</title>
+<meta name="description" content="Arpit Srivastav — technical writer and LinkedIn ghostwriter. Clear writing on AI, software and cloud.">
+<meta property="og:title" content="Arpit Srivastav · Technical writer">
+<meta property="og:description" content="Technical writing that readers actually finish.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mute:light-dark(#5b6270,#9aa2b0);--line:light-dark(#e6e9ee,#252a33);--acc:light-dark(#2f5873,#8fb6d1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+h1,h2{line-height:1.1;font-weight:600;margin:0}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:28px}
+p{margin:0 0 14px}a{color:var(--acc)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid var(--ink);color:var(--ink);transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+html{scroll-behavior:smooth}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav .wrap{display:flex;align-items:center;gap:22px;min-height:72px}
+nav b{font-weight:600;margin-right:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+</style>
+<nav><div class="wrap"><b>Arpit Srivastav</b><a href="#work">Writing</a><a href="#ghost">Ghostwriting</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{padding:72px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.hero h1 em{font-weight:400;color:var(--acc)}
+#rot{display:inline-block;transition:opacity .35s,transform .35s,filter .35s}#rot.out{opacity:0;transform:translateY(8px);filter:blur(4px)}
+.hero .lede{font-size:19px;color:var(--mute);margin:22px 0 32px;max-width:34ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.ed{border:1px solid var(--line);border-radius:12px;padding:26px 28px;min-height:260px}
+.ed small{display:block;font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.old{font-size:15px;color:var(--mute);text-decoration:line-through;text-decoration-color:var(--acc);min-height:3em;margin-bottom:22px}
+.new{font-size:20px;line-height:1.45;margin:0;min-height:4.4em}
+.new::after{content:"";display:inline-block;width:2px;height:1em;background:var(--acc);margin-left:2px;vertical-align:-.12em;animation:bl 1s steps(1) infinite}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:48px}}
+</style>
+<section class="hero"><div class="wrap">
+ <div>
+  <h1>Technical writing that <em id="rot">readers actually finish.</em></h1>
+  <p class="lede">Clear blogs, explainers and LinkedIn posts on AI, software and cloud.</p>
+  <div class="cta"><a class="btn solid" href="#contact">Work with me</a><a class="btn" href="#work">Read my writing</a></div>
+ </div>
+ <div class="ed" aria-live="polite">
+  <small>Before</small><p class="old" id="edOld"></p>
+  <small style="color:var(--acc)">After</small><p class="new" id="edNew"></p>
+ </div>
+</div></section>
+
+<style>
+.list{border-top:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding .3s,color .3s}
+.list a:hover{padding-left:10px;color:var(--acc)}
+.list span{font-size:20px}
+.list small{font-size:14px;color:var(--mute)}
+.more{display:inline-block;margin-top:24px;font-size:15px}
+</style>
+<section id="work"><div class="wrap">
+ <h2>Selected writing</h2>
+ <div class="list" id="list"></div>
+ <a class="more" href="https://arpitsrivastav15s.medium.com/" target="_blank" rel="noopener">All articles on Medium →</a>
+</div></section>
+
+<style>
+.gw{border-top:1px solid var(--line)}
+.gw .note{color:var(--mute);font-size:15px;margin:-16px 0 24px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.pills button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer;transition:color .2s,border-color .2s}
+.pills button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.pills button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.post{max-width:640px;border:1px solid var(--line);border-radius:12px;padding:24px 26px;transition:opacity .3s}
+.post.fade{opacity:0}
+.post .who{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.post .av{width:40px;height:40px;border-radius:50%;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);display:grid;place-items:center;font-size:15px;font-weight:600;flex:none}
+.post .who b{display:block;font-size:15px;font-weight:600}.post .who small{font-size:13px;color:var(--mute)}
+.post .txt{white-space:pre-line;font-size:16.5px;line-height:1.6}
+</style>
+<section id="ghost" class="gw"><div class="wrap">
+ <h2>Ghostwriting samples</h2>
+ <p class="note">Written for fictional clients to show range of voice. Your posts would sound like you.</p>
+ <div class="pills" id="pills"></div>
+ <article class="post" id="post"><div class="who"><span class="av" id="pAv"></span><div><b id="pWho"></b><small id="pRole"></small></div></div><div class="txt" id="pTxt"></div></article>
+</div></section>
+
+<style>
+.about{border-top:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}
+.me{width:120px;height:120px;border-radius:50%;margin-top:20px;display:grid;place-items:center;font-size:30px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);overflow:hidden}.me img{width:100%;height:100%;object-fit:cover}
+.about p{font-size:19px;max-width:56ch}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="about"><div class="wrap">
+ <div><h2>About</h2><div class="me"><img src="photo.jpg" alt="Arpit Srivastav"></div></div>
+ <div>
+  <p>I write about technology for busy people: one idea, a real example, and no jargon. I ghostwrite LinkedIn posts for founders and tech leaders, and write blogs and explainers for tech companies.</p>
+  <p style="color:var(--mute)">Five years as a software engineer means I get the details right, so your team never has to explain things twice.</p>
+ </div>
+</div></section>
+
+<style>
+.contact{border-top:1px solid var(--line);text-align:center}
+.contact h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:16px}
+.contact p{color:var(--mute);font-size:18px}
+.contact .cta{justify-content:center;margin-top:28px}
+.contact .mail{font-size:clamp(18px,2.4vw,22px);color:var(--ink);overflow-wrap:anywhere}
+footer{padding:32px 0;font-size:14px;color:var(--mute);text-align:center}
+</style>
+<section id="contact" class="contact"><div class="wrap">
+ <h2>Have an idea worth explaining?</h2>
+ <p>First sample is free.</p>
+ <p style="font-size:15px">Starter rates: LinkedIn ghostwriting from ₹15,000/month · Blog posts from ₹5,000</p>
+ <p><a class="mail" href="mailto:arpitsrivastav15s@gmail.com">arpitsrivastav15s@gmail.com</a></p>
+ <div class="cta" id="links"></div>
+</div></section>
+<footer>© 2026 Arpit Srivastav</footer>
+
+<script>
+{
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(hover:hover)').matches;
+const M='https://arpitsrivastav15s.medium.com/', L='https://www.linkedin.com/feed/update/urn:li:activity:';
+const work=[
+ ["Inside the October 19 AWS outage: how a race condition took DynamoDB offline","Medium",M+"inside-the-october-19-aws-outage-how-a-race-condition-took-dynamodb-offline-343866190e0c"],
+ ["Why Redis doesn't use a real LRU cache","LinkedIn",L+"7538104873729355778/"],
+ ["From chaos to Kafka: how event-driven systems changed the way we move data","Medium",M+"from-chaos-to-kafka-how-event-driven-systems-changed-the-way-we-move-data-2506ce71940d"],
+ ["How AI chatbots remember your conversation","LinkedIn",L+"7537012462211067904/"],
+ ["Microservices done right: understanding service boundaries","Medium",M+"microservices-done-right-understanding-service-boundaries-8c5f05d17f15"],
+ ["Indexing demystified: how databases find data lightning fast","Medium",M+"indexing-demystified-how-databases-find-data-lightning-fast-1c445ad1bbc9"]
+];
+document.getElementById('list').innerHTML=work.map(([t,s,u])=>`<a href="${u}" target="_blank" rel="noopener"><span>${t}</span><small>${s}</small></a>`).join('');
+
+const links=[["LinkedIn","https://www.linkedin.com/in/arpit-srivastav-a0321a197/",1],["Medium",M],["Contra","https://contra.com/arpit_srivastav_j9y1jdtl"]];
+document.getElementById('links').innerHTML=links.map(([n,u,s])=>`<a class="btn${s?' solid':''}" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('');
+
+
+// ghostwriting samples
+const gs=[
+ {k:"AI founder",n:"Priya, Founder",r:"AI customer-support startup",a:"P",t:`We almost shut down our AI product in month four.
+
+Not because the model was bad. Because nobody trusted it.
+
+A user asked one question, got one confident wrong answer, and never came back. That happened again and again.
+
+So we stopped shipping features and did three boring things:
+→ Show the source behind every answer
+→ Say "I'm not sure" when confidence is low
+→ Let users flag a bad reply in one tap
+
+Accuracy barely moved. Retention climbed every week after.
+
+People don't need AI to be perfect. They need to know when not to trust it.
+
+Founders building with AI: what made your users trust it?`},
+ {k:"SaaS CEO",n:"Rahul, CEO",r:"B2B SaaS, 60 people",a:"R",t:`The best engineer I ever hired failed our coding round.
+
+She got stuck halfway. Said "I don't know this one." Then talked through exactly how she'd find out.
+
+Every other candidate that week pretended. She didn't.
+
+Two years later, she leads our platform team.
+
+We changed how we hire after that:
+→ Fewer puzzles, more real problems from our own product
+→ We score how people think, not just whether they finish
+→ "I don't know" is a green flag
+
+Hiring for confidence gets you good interviews.
+Hiring for honesty gets you good engineers.`},
+ {k:"CTO",n:"Meera, CTO",r:"Fintech scale-up",a:"M",t:`Every big outage I've lived through had the same first line in the postmortem:
+
+"It looked like a small change."
+
+Small changes skip review.
+Small changes ship on Friday evening.
+Small changes never get a rollback plan.
+
+So our rule now is simple:
+→ No change is too small for a rollback plan
+→ If it touches config, someone else reads it
+→ Fridays are for fixes, not features
+
+It costs us maybe an hour a week.
+It has saved us entire weekends.
+
+What's the "small change" rule on your team?`},
+ {k:"Case study",n:"Case study excerpt",r:"For a developer-tools company",a:"CS",t:`How a payments startup cut support tickets by 40% in one quarter
+
+The problem wasn't the product. It was the docs.
+
+Developers integrating the API kept hitting the same three errors, and every one of them became a support ticket. The fixes were already documented, just buried on page nine.
+
+The team rewrote their docs around those errors instead of around features. Each error message now links straight to a one-screen fix, with a copy-paste example.
+
+Within a quarter, integration tickets dropped by 40%, and new customers went live days faster.
+
+Good documentation isn't a manual. It's the answer to the question your user is asking right now.`}
+];
+let gi=0;const pills=document.getElementById('pills'),post=document.getElementById('post');
+function gdraw(){pills.innerHTML=gs.map((g,i)=>`<button type="button" aria-pressed="${i===gi}" data-i="${i}">${g.k}</button>`).join('');
+ const g=gs[gi];document.getElementById('pAv').textContent=g.a;document.getElementById('pWho').textContent=g.n;document.getElementById('pRole').textContent=g.r;document.getElementById('pTxt').textContent=g.t}
+pills.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gi=+b.dataset.i;if(calm){gdraw();return}post.classList.add('fade');setTimeout(()=>{gdraw();post.classList.remove('fade')},250)});
+gdraw();
+
+// rotating headline
+const rot=document.getElementById('rot'),words=["readers actually finish.","engineers trust.","sounds like you.","makes hard ideas simple."];
+if(!calm){let i=0;setInterval(()=>{rot.classList.add('out');setTimeout(()=>{i=(i+1)%words.length;rot.textContent=words[i];rot.classList.remove('out')},360)},3400)}
+
+// live edit
+const ex=[
+ ["Leveraging an approximated LRU eviction policy, Redis optimizes memory utilization through probabilistic sampling of the keyspace.","Redis doesn't track every key. It checks a few at random and drops the oldest. Close enough, and 800 MB cheaper."],
+ ["Conversational state persistence in LLM applications is achieved through context re-transmission on every inference request.","Chatbots don't remember you. The app sends the whole chat again, every time, and you pay for every token."],
+ ["ORM-induced N+1 query anti-patterns cause linear query amplification proportional to result-set cardinality.","Your page shows 100 orders. Your code runs 101 queries to do it."]
+];
+const eO=document.getElementById('edOld'),eN=document.getElementById('edNew');let ei=0;
+function show(){const [o,n]=ex[ei];eO.textContent=o;
+ if(calm){eN.textContent=n;return}
+ eN.textContent='';let k=0;const tick=()=>{eN.textContent=n.slice(0,++k);if(k<n.length)setTimeout(tick,24+Math.random()*30);else setTimeout(()=>{ei=(ei+1)%ex.length;show()},3000)};setTimeout(tick,800)}
+show();
+
+// reveal on scroll
+if(!calm){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+ document.querySelectorAll('section h2,.list a,.gw .note,.post,.about p,.contact p,.contact .cta').forEach((el,k)=>{el.classList.add('rv');el.style.transitionDelay=(k%6)*60+'ms';io.observe(el)})}
+
+// magnetic buttons
+if(fine&&!calm)document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.15}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+}
+</script>
+</body>
+</html>
